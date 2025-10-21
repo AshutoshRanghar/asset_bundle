@@ -1,0 +1,12 @@
+resources:
+  jobs:
+    demo_job_ansh:
+      name: demo_job_ansh
+      tasks:
+        - task_key: DAB_PIPELINE
+          notebook_task:
+            notebook_path: ../../src/notebook.ipynb
+            source: WORKSPACE
+          existing_cluster_id: 0720-174414-717oe34m
+      queue:
+        enabled: true
